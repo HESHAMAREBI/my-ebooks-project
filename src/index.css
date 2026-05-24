@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-amiri: "Amiri", "Scheherazade New", serif;
+  --font-sans: "Cairo", sans-serif;
+  --font-kufi: "Reem Kufi", sans-serif;
+}
+
+/* Custom gorgeous animation for page turns and book feeling */
+@layer utilities {
+  .direction-rtl {
+    direction: rtl;
+  }
+}
+
+/* Custom scrollbars for manuscript feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-amber-800);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-amber-900);
+}

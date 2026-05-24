@@ -1,0 +1,6 @@
+{
+  "name": "حزب الإمام النووي",
+  "description": "قراءة وتصفح حزب الإمام النووي الشريف بتصميم إسلامي راقي وتجربة قراءة تفاعلية مريحة وممتعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
